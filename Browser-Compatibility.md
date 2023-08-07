@@ -1,0 +1,1 @@
+We officially support the last two versions of every major browser. Specifically, we test on the following
