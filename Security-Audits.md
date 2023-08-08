@@ -1,3 +1,5 @@
+Audit your public or private ```hat.sh-reworked``` instance to make sure your service it is hardened against cyberattacks.
+
 - [Internet.nl](https://internet.nl/site/hat.whateveritworks.org)
 - [HSTS Preload](https://hstspreload.org/)
 - [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=hat.whateveritworks.org)
@@ -12,3 +14,6 @@
 - [csp-evaluator.withgoogle.com](https://csp-evaluator.withgoogle.com/)
 - [OpenWPM](https://github.com/openwpm/OpenWPM)
 - [privacyscore.org](https://privacyscore.org/)
+- [XSS.Report](https://xss.report)
+
+```Make sure to not have any duplicates headers as some we already implemented inside the code```.
